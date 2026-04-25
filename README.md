@@ -104,7 +104,7 @@ The system follows a **client-server model**:
 * Blood Availability
 * Donor Information
 * Laboratory Reports
-* 
+
 ## 💬 Conclusion
 
 This project demonstrates how **network segmentation and access control** can significantly improve the **security, efficiency, and organization** of healthcare systems. It provides a strong foundation for building real-world secure medical networks.
